@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-28T01:54:47.480Z",
+ "builtAt": "2026-11-28T23:22:44.291Z",
  "sources": {
   "boundaries": {
    "version": "ver20261001",
@@ -13,7 +13,7 @@
   "childcare": {
    "dataDate": "2026-11-28",
    "url": "https://data.seoul.go.kr (SERVICE=ChildCareInfo, 서울시 어린이집 정보)",
-   "fetchedAt": "2026-11-28T01:54:46.862Z"
+   "fetchedAt": "2026-11-28T23:22:43.809Z"
   }
  },
  "counts": {
