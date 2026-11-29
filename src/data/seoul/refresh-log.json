@@ -1,6 +1,17 @@
 {
  "runs": [
   {
+   "mode": "daily",
+   "did": "daily",
+   "started": "2026-11-29T23:43:23.604Z",
+   "finished": "2026-11-29T23:43:31.302Z",
+   "ok": true,
+   "changed": true,
+   "notes": [
+    "내용 변경 없음"
+   ]
+  },
+  {
    "mode": "hourly",
    "did": "hourly",
    "started": "2026-11-29T08:39:47.539Z",
