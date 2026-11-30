@@ -1,6 +1,17 @@
 {
  "runs": [
   {
+   "mode": "weekly",
+   "did": "weekly",
+   "started": "2026-11-30T01:08:06.171Z",
+   "finished": "2026-11-30T01:08:28.387Z",
+   "ok": true,
+   "changed": true,
+   "notes": [
+    "내용 변경: seoul-transit-raw.json"
+   ]
+  },
+  {
    "mode": "daily",
    "did": "daily",
    "started": "2026-11-29T23:43:23.604Z",
