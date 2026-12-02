@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-01T08:21:35.972Z",
+ "builtAt": "2026-12-02T08:49:59.801Z",
  "sources": {
   "boundaries": {
    "version": "ver20261001",
@@ -11,9 +11,9 @@
    "url": "https://jumin.mois.go.kr/ageStatMonth.do (행정안전부 주민등록인구, 행정동별 0~9세 1세 단위)"
   },
   "childcare": {
-   "dataDate": "2026-12-01",
+   "dataDate": "2026-12-02",
    "url": "https://data.seoul.go.kr (SERVICE=ChildCareInfo, 서울시 어린이집 정보)",
-   "fetchedAt": "2026-12-01T08:21:35.225Z"
+   "fetchedAt": "2026-12-02T08:49:59.209Z"
   }
  },
  "counts": {
@@ -91,15 +91,6 @@
    "address": "서울특별시 양천구 신정로13길 20 ."
   },
   {
-   "id": "11380000698",
-   "name": "대영어린이집",
-   "sigunguCode": "11380",
-   "issue": "outside_sigungu",
-   "lat": 37.56647,
-   "lng": 126.977963,
-   "address": "서울특별시 은평구 응암로 376"
-  },
-  {
    "id": "11380000699",
    "name": "꿈동산어린이집",
    "sigunguCode": "11380",
@@ -107,6 +98,15 @@
    "lat": 37.56647,
    "lng": 126.977963,
    "address": "서울특별시 은평구 서오릉로22길 16-1 101호"
+  },
+  {
+   "id": "11380000698",
+   "name": "대영어린이집",
+   "sigunguCode": "11380",
+   "issue": "outside_sigungu",
+   "lat": 37.56647,
+   "lng": 126.977963,
+   "address": "서울특별시 은평구 응암로 376"
   },
   {
    "id": "11560000508",
