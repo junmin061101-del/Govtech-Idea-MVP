@@ -2,6 +2,18 @@
  "runs": [
   {
    "mode": "hourly",
+   "did": "daily",
+   "started": "2026-12-04T07:49:01.707Z",
+   "finished": "2026-12-04T07:49:12.556Z",
+   "ok": true,
+   "changed": true,
+   "notes": [
+    "데이터 빌드가 40시간 없어 daily로 따라잡기",
+    "내용 변경: seoul-childcare-raw.json"
+   ]
+  },
+  {
+   "mode": "hourly",
    "did": "hourly",
    "started": "2026-12-03T11:21:04.054Z",
    "finished": "2026-12-03T11:21:21.559Z",
